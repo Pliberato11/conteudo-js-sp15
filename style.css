@@ -1,0 +1,18 @@
+.aulas {
+  line-height: 50px;
+  font-size: large;
+}
+ul {
+  list-style: none;
+}
+ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: large;
+}
+button {
+  font-family: 'Times New Roman', Times, serif;
+}
+button:hover{
+  font-weight: bold;
+}
